@@ -24,6 +24,13 @@ That will show the html output of our project.
 
 ### 4) Developer Notes
 
+Edit .rst files to add changes to the doc during build.
+
+**Eg:** 
+
+Seo-Panel-Docs/plugins.rst
+Seo-Panel-Docs/plugins/link-diagnosis.rst
+
 **Ref:** https://matplotlib.org/sampledoc/
 
 
